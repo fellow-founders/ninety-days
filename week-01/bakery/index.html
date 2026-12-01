@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bram's Bakery</title>
+  <style>
+    :root { --ink: #2b2118; --paper: #fbf6ec; --crust: #9a5b2a; --line: #e4d8c3; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 18px/1.6 Georgia, 'Times New Roman', serif; }
+    header, main, footer { max-width: 720px; margin: 0 auto; padding: 24px 20px; }
+    header { border-bottom: 2px solid var(--line); }
+    h1 { margin: 0 0 4px; font-size: 40px; line-height: 1.1; color: var(--crust); }
+    h2 { margin: 32px 0 8px; font-size: 24px; }
+    p { margin: 0 0 16px; }
+    ul { margin: 0 0 16px; padding: 0; list-style: none; }
+    li { display: flex; justify-content: space-between; padding: 10px 0; border-bottom: 1px solid var(--line); }
+    a { color: var(--crust); }
+    .order { display: inline-block; padding: 14px 24px; background: var(--crust); color: #fff; text-decoration: none; border-radius: 6px; font-family: system-ui, 'Segoe UI', sans-serif; font-weight: 600; }
+    .order:hover, .order:focus-visible { background: #7c4520; }
+    footer { border-top: 2px solid var(--line); font-size: 16px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Bram's Bakery</h1>
+    <p>Open Tuesday to Saturday, 7:00 to 17:00.</p>
+  </header>
+
+  <main>
+    <h2>Welcome</h2>
+    <p>Welcome to our bakery. We make bread. Come and have a look at what we have.</p>
+
+    <h2>Bread of this week</h2>
+    <ul>
+      <li><span>Country white</span><span>4.20</span></li>
+      <li><span>Dark rye</span><span>4.80</span></li>
+      <li><span>Seeded brown</span><span>4.50</span></li>
+    </ul>
+
+    <h2>Order for pickup</h2>
+    <p>Order before 16:00 and pick up your bread the next morning. Call us on 020 7946 0142 or send a mail.</p>
+    <p><a class="order" href="mailto:orders@bakery.example?subject=Bread%20order">Order by mail</a></p>
+  </main>
+
+  <footer>
+    <p>Bram's Bakery, 12 Mill Lane. Telephone: <a href="tel:+442079460142">+44 20 7946 0142</a>.</p>
+    <p>Opening hours: Tuesday to Friday 7.00 to 17.00, Saturday 7.00 to 14.00. Closed on Sunday and Monday.</p>
+    <p>Questions about an order? Ring 02079460142.</p>
+  </footer>
+</body>
+</html>
