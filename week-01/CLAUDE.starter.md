@@ -1,3 +1,8 @@
-# Website for [name of the bakery]
-
-The eight starter lines are added here when the week is checked.
+- Client: [name of the bakery], owner Bram.
+- All prices shown include VAT.
+- Opening hours: [days and times].
+- Language of the site: [language].
+- Change only what the request names.
+- Ask before rewriting a whole page.
+- To check the page: [command or steps].
+- Decided: [one decision and its reason].
